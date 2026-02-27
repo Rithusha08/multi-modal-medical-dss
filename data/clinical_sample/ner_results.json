@@ -1,0 +1,28 @@
+[
+  {
+    "note_id": 1,
+    "text": "Patient presents with fever, cough and chest X-ray showing pneumonia.",
+    "entities": [],
+    "diseases": []
+  },
+  {
+    "note_id": 2,
+    "text": "MRI reveals brain tumor in frontal lobe with associated edema.",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "score": 0.9690492749214172,
+        "word": "MR",
+        "start": 0,
+        "end": 2
+      }
+    ],
+    "diseases": []
+  },
+  {
+    "note_id": 3,
+    "text": "Patient has diabetes mellitus type 2 and hypertension.",
+    "entities": [],
+    "diseases": []
+  }
+]
